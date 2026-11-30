@@ -1,24 +1,25 @@
 <!doctype html>
 <html lang="no">
 <head>
-  <meta charset="utf-8">
+  <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#092c55">
-  <title>Rush Café – Presentasjon</title>
+  <meta name="theme-color" content="#650000">
+  <title>Rush Café – Julepresentasjon</title>
   <style>
     * { box-sizing: border-box; }
-    html, body {
-      margin: 0; width: 100%; height: 100%; overflow: hidden;
-      background: #092c55;
-    }
-    body { font-family: Arial, Helvetica, sans-serif; }
+    html, body { margin: 0; width: 100%; height: 100%; overflow: hidden; background: #650000; }
     .presentation {
       position: fixed; inset: 0; width: 100vw; height: 100vh;
-      background: #092c55;
+      background: #650000 url('christmas-cafe-bg.png') center center / 100% 100% no-repeat;
     }
     iframe {
-      display: block; width: 100%; height: 100%;
-      border: 0; background: #092c55;
+      position: absolute;
+      left: 15.2%; top: 23.7%;
+      width: 69.6%; height: 63.2%;
+      border: 0; background: transparent;
+    }
+    @media (max-aspect-ratio: 4/3) {
+      iframe { left: 8%; top: 27%; width: 84%; height: 56%; }
     }
   </style>
 </head>
