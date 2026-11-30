@@ -1,36 +1,14 @@
 <!doctype html>
-<html lang="no">
-<head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#092c55">
-  <title>Rush Café – Presentasjon</title>
-  <style>
-    * { box-sizing: border-box; }
-    html, body {
-      margin: 0; width: 100%; height: 100%; overflow: hidden;
-      background: #092c55;
-    }
-    body { font-family: Arial, Helvetica, sans-serif; }
-    .presentation {
-      position: fixed; inset: 0; width: 100vw; height: 100vh;
-      background: #092c55;
-    }
-    iframe {
-      display: block; width: 100%; height: 100%;
-      border: 0; background: #092c55;
-    }
-  </style>
-</head>
-<body>
-  <main class="presentation">
-    <iframe
-      src="https://docs.google.com/presentation/d/e/2PACX-1vQmWatuZvcwoDwb6o4tdAJm1nNitEf5J-6P8MHlyu1CMGdkkKTrU2SOJSwGqzp7HTSSU8upm9SLyTyk/embed?start=true&amp;loop=true&amp;delayms=5000&amp;rm=minimal"
-      title="Rush Café – presentasjon"
-      allow="autoplay; fullscreen"
-      allowfullscreen
-      loading="eager">
-    </iframe>
-  </main>
-</body>
-</html>
+<html lang="no"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#650000"><title>Rush Café – Julepresentasjon</title>
+<style>
+*{box-sizing:border-box}html,body{margin:0;width:100%;height:100%;overflow:hidden;background:#650000}
+body{font-family:Arial,sans-serif}
+.stage{position:fixed;inset:0;background:#650000 url("christmas-bg.png") center center/cover no-repeat;display:flex;align-items:center;justify-content:center}
+.slide{display:block;width:78vw;height:auto;max-height:78vh;object-fit:contain;box-shadow:0 0 0 5px rgba(255,205,90,.95),0 0 30px rgba(255,175,35,.7);border-radius:4px}
+@media(max-aspect-ratio:4/3){.slide{width:88vw;max-height:72vh}}
+</style></head><body><main class="stage"><img class="slide" id="slide" src="slide-01.jpg" alt="Rush Café"></main>
+<script>
+const slides=Array.from({length:9},(_,i)=>`slide-${String(i+1).padStart(2,'0')}.jpg`);
+let n=0;setInterval(()=>{n=(n+1)%slides.length;document.getElementById('slide').src=slides[n]},8000);
+</script></body></html>
